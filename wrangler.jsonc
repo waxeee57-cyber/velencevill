@@ -2,11 +2,13 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "velencevill",
   "main": ".open-next/worker.js",
+  "keep_vars": true,
   "compatibility_date": "2026-11-01",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
   "images": { "binding": "IMAGES" },
   "kv_namespaces": [{ "binding": "NEXT_INC_CACHE_KV", "id": "19618e1fbed448e49ed9c4871e3d8df0" }],
   "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "velencevill" }],
+  "vars": { "BLOB_STORE_ID": "store_P8qd9w7LpofoM847" },
   "observability": { "enabled": true }
 }
